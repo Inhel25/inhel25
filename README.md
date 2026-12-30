@@ -1,11 +1,18 @@
 <div align="center">
 
 <!-- Header Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e0f4ff,35:b8e1ff,70:9fd0ff,100:c7e2ff&height=210&section=header&text=Ina%20Helan%20%E2%9C%A8&fontSize=48&fontColor=2b5b8c&fontAlignY=36&desc=%F0%9F%A6%8B%20welcome%20to%20my%20cute%20little%20blue%20GitHub%20corner%20%F0%9F%A6%8B&descAlignY=58&descSize=16&animation=twinkling" alt="Ina Helan Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e0f4ff,35:b8e1ff,70:9fd0ff,100:c7e2ff&height=130&section=header&animation=fadeIn" alt="Ina Helan Header"/>
+
+<!-- Cute Script Title -->
+<a href="https://github.com/Inhel25">
+  <img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=46&duration=2200&pause=10000&color=4A90D9&center=true&vCenter=true&repeat=false&width=520&height=75&lines=%E2%99%A1+Ina+Helan+%E2%99%A1" alt="Ina Helan"/>
+</a>
+
+<br/>
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/Inhel25">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=21&duration=3000&pause=900&color=3B82C4&center=true&vCenter=true&width=560&lines=haaiii!+aku+Ina+Helan+%F0%9F%A9%B5+(%E2%80%A2%CC%80%E1%B4%97%E2%80%A2%CC%81)%E2%99%A1;cute+girl%2C+tiny+commits%2C+big+dreams+%E2%9C%A8%F0%9F%92%BB;pelan-pelan+ngulik+kode+di+GitHub+%E2%98%81%EF%B8%8F;powered+by+es+kopi+susu+%26+blue+vibes+%E2%98%95%F0%9F%92%99" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&duration=3000&pause=900&color=6BA8E5&center=true&vCenter=true&width=560&lines=welcome+to+my+cute+little+blue+GitHub+corner+%E2%99%A1;haaiii!+aku+Ina+Helan+%C2%B7+(%E2%80%A2%CC%80%E1%B4%97%E2%80%A2%CC%81)%E2%99%A1;cute+girl%2C+tiny+commits%2C+big+dreams+%E2%98%81;powered+by+es+kopi+susu+%26+blue+vibes+%E2%98%95" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -47,7 +54,7 @@ Halooo! Aku **Ina Helan**, bisa dipanggil **Ina** atau **Inhel** `૮ ˶ᵔ ᵕ 
 - 💻 **Prinsip ngulik:** *"bug boleh bikin pusing, tapi vibe harus tetap imut & adem"*
 - 🍰 **Bahan bakar:** dessert manis, minuman dingin, dan playlist lucu
 - 🐾 **Soft spot:** kucing gemoy, kelinci gembul, awan biru, dan commit yang langsung ijo
-- 💌 **Fun fact:** tiap lihat warna biru pastel langsung happy, tiap `git push` berhasil langsung senyum-senyum sendiri ✨
+- 💌 **Fun fact:** tiap lihat warna biru pastel langsung happy, tiap `git push` berhasil langsung senyum-senyum sendiri 🩵
 
 ---
 
@@ -80,7 +87,7 @@ Halooo! Aku **Ina Helan**, bisa dipanggil **Ina** atau **Inhel** `૮ ˶ᵔ ᵕ 
 
 <div align="center">
 
-| ✨ Kategori | 💙 Favorit |
+| ☁️ Kategori | 💙 Favorit |
 | :---: | :---: |
 | 🎨 Warna | Biru pastel, baby blue, sky blue, putih awan |
 | 🍓 Cemilan | Strawberry cake, cokelat, minuman manis |
@@ -98,7 +105,7 @@ Halooo! Aku **Ina Helan**, bisa dipanggil **Ina** atau **Inhel** `૮ ˶ᵔ ᵕ 
 Keimutan     : [████████████████████] 100%  (gak bisa ditawar yaa 😤💙)
 Semangat Push: [████████████████░░░░]  80%  (asal ada cemilan 🧋)
 Ngantuk      : [█████████████████░░░]  85%  (tapi masih kuat kok 😴)
-Blue Vibes   : [████████████████████] 100%  (selalu adem ✨☁️)
+Blue Vibes   : [████████████████████] 100%  (selalu adem 🩵☁️)
 ```
 
 ---
@@ -124,7 +131,7 @@ Makasih banyak udah mampir ke profil **Ina Helan**! Jangan lupa kasih ⭐ kalau 
 
 <br/><br/>
 
-<sub>dibuat dengan penuh cinta, sparkle ✨, dan kegemoyan oleh <b>Ina Helan</b> 🦋</sub>
+<sub>dibuat dengan penuh cinta, awan biru ☁️, dan kegemoyan oleh <b>Ina Helan</b> 🩵</sub>
 
 <!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:c7e2ff,35:9fd0ff,70:b8e1ff,100:e0f4ff&height=120&section=footer" alt="Footer"/>
