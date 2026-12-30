@@ -56,10 +56,10 @@ Halooo! Aku **Ina Helan**, bisa dipanggil **Ina** atau **Inhel** `૮ ˶ᵔ ᵕ 
 <div align="center">
 
 <a href="https://github.com/Inhel25">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Inhel25&show_icons=true&hide_border=false&bg_color=f2f8ff&title_color=2f74b5&text_color=3b5b7a&icon_color=6cb4ee&border_color=c2e0ff&border_radius=16&custom_title=Ina's%20GitHub%20Stats%20%F0%9F%A9%B5" alt="Ina's GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Inhel25&show_icons=true&hide_border=false&bg_color=f2f8ff&title_color=2f74b5&text_color=3b5b7a&icon_color=6cb4ee&border_color=c2e0ff&border_radius=16&custom_title=Ina%27s%20GitHub%20Stats" alt="Ina's GitHub Stats"/>
 </a>
 <a href="https://github.com/Inhel25">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inhel25&layout=compact&bg_color=eef6ff&title_color=3d6fb4&text_color=3b5b7a&border_color=c9e2ff&border_radius=16&custom_title=Bahasa%20Favorit%20%E2%9C%A8" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Inhel25&layout=compact&bg_color=eef6ff&title_color=3d6fb4&text_color=3b5b7a&border_color=c9e2ff&border_radius=16&custom_title=Bahasa%20Favorit" alt="Top Languages"/>
 </a>
 
 <br/><br/>
